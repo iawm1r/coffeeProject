@@ -5,7 +5,7 @@ const Hero = () => {
   const navigation = useNavigate()
   return (
     <div
-      style={{ backgroundImage: `url(${imageHero})` }}
+      style={{ backgroundImage: `url(${imageHero})`, backgroundPosition:"center" }}
       className="w-full h-[55vh] lg:h-[110vh] bg-cover bg-no-repeat relative flex"
     >
       <div className="absolute top-20 left-10 text-right lg:top-60  lg:left-20 max-md:w-[70%] backdrop-blur-[3px] lg:backdrop-blur-0 md:left-28 ">

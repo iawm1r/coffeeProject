@@ -4,7 +4,6 @@ import { Link } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faShoppingCart } from "@fortawesome/free-solid-svg-icons";
 import { ShopContext } from "../context/CartContext";
-import { useNavigate } from "react-router-dom";
 import { IoSearchOutline } from "react-icons/io5";
 import CoffeeMenu from "../data/data";
 const Header = () => {
@@ -103,7 +102,7 @@ const Header = () => {
           <div className="relative w-[340px]">
             <form
               onSubmit={(e) => e.preventDefault()}
-              className="flex items-center w-[200px] sm:w-[300px] md:w-full mr-2 h-[42px] bg-white/85 border border-white/50 rounded-full px-3"
+              className="flex items-center w-[180px] sm:w-[300px] md:w-full mr-2 h-[42px] bg-white/85 border border-white/50 rounded-full px-3"
             >
               <input
                 type="text"
@@ -111,7 +110,7 @@ const Header = () => {
                 value={searchTerm}
                 onChange={handleSearch}
                 onFocus={() => setShowSuggestions(true)}
-                className="w-full bg-transparent outline-none border-none text-[#3c2113] text-[13px] text-right"
+                className="w-full bg-transparent outline-none border-none text-[#3c2113] text-[13px] text-right "
               />
 
               <button type="submit">
@@ -164,9 +163,9 @@ const Header = () => {
               to="/signup"
               state={{ isLogin: false }}
               onClick={() => setIsMenuOpen(false)}
-              className="bg-cream px-4 py-1 shadow-sm shadow-cream rounded-3xl text-gray-950"
+              className="bg-cream w-[80px] py-1 shadow-sm shadow-cream rounded-xl text-gray-950"
             >
-              ثبت نام{" "}
+             ثبت نام
             </Link>
             <Link
               to="/login"
@@ -226,7 +225,7 @@ const Header = () => {
                       setIsMenuOpen(false);
                     }}
                   >
-                    درباره ما{" "}
+                    درباره ما
                   </Link>
                 </li>
                 <li className="bg-cream block w-full  py-2 hover:bg-gray-300 transition-all duration-500">

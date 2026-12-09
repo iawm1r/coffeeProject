@@ -18,6 +18,7 @@ const Menu2 = () => {
   const [searchParams] = useSearchParams();
 
   const searchTerm = searchParams.get("search") || "";
+  
   const filteredProducts = CoffeMenu.filter((product) => {
     const matchesCategory =
       activeCategory === "all" || product.category === activeCategory;
@@ -26,7 +27,7 @@ const Menu2 = () => {
       .toLowerCase()
       .includes(searchTerm.trim().toLowerCase());
       
-    const matchesId = product.id >= 4
+    const matchesId = product.id >= 5
 
     return matchesCategory && matchesSearch && matchesId;
   });
@@ -77,7 +78,6 @@ const Menu2 = () => {
               <p className="text-xl font-bold">محصولی با این نام پیدا نشد!</p>
             ) : (
               filteredProducts
-                .filter((product) => product.id >= 5)
                 .map((product) => {
                   return (
                     <div className="product-card" key={product.id}>
