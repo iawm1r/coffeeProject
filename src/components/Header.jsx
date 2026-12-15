@@ -42,7 +42,7 @@ const Header = () => {
     return prev + current.count;
   }, 0);
   return (
-    <header className="absolute top-0 left-0 w-full text-white z-10">
+    <header className="fixed top-0 left-0 w-full text-white z-10">
       <nav className="px-10 py-5">
         <div className="flex justify-between items-center ">
           <div className="hidden lg:flex lg:gap-6 lg:items-center">
@@ -163,7 +163,7 @@ const Header = () => {
               to="/signup"
               state={{ isLogin: false }}
               onClick={() => setIsMenuOpen(false)}
-              className="bg-cream w-[80px] py-1 shadow-sm shadow-cream rounded-xl text-gray-950"
+              className="bg-cream w-[80px] py-1 shadow-sm shadow-cream rounded-xl text-gray-950 m-3"
             >
              ثبت نام
             </Link>
@@ -171,7 +171,7 @@ const Header = () => {
               to="/login"
               state={{ isLogin: true }}
               onClick={() => setIsMenuOpen(false)}
-              className="py-1 mx-2"
+              className="py-1 mx-2 hidden sm:block"
             >
               ورود
             </Link>
