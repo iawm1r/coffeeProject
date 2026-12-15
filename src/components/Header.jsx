@@ -101,7 +101,7 @@ const Header = () => {
           <div className="relative w-full md:w-[300px]">
             <form
               onSubmit={(e) => e.preventDefault()}
-              className="flex items-center w-full  sm:w-[300px] md:w-full mr-2 h-[42px] bg-white/85 border border-white/50 rounded-full px-3"
+              className="flex items-center justify-between w-full  sm:w-[300px] md:w-full mr-2 h-[42px] bg-white/85 border border-white/50 rounded-full px-3"
             >
               <input
                 type="text"
@@ -109,7 +109,7 @@ const Header = () => {
                 value={searchTerm}
                 onChange={handleSearch}
                 onFocus={() => setShowSuggestions(true)}
-                className="w-[100px] bg-transparent outline-none border-none text-[#3c2113] text-[13px] text-right "
+                className="w-[150px] bg-transparent outline-none border-none text-[#3c2113] text-base text-right "
               />
 
               <button type="submit">
