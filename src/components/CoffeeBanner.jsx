@@ -8,7 +8,7 @@ const CoffeeBanner = () => {
       style={{ backgroundImage: `url(${banner})` }}
     >
       <div className="absolute top-0 left-0 w-full h-full bg-[#7b4c21]/40"></div>
-      <div className="absolute left-5 w-[50%] top-[150px]  sm:top-60 sm:w-[50%] lg:w-[40%]  lg:top-1/2 text-right flex flex-col gap-5 ">
+      <div className="absolute z-[999] left-5 w-[50%] top-[120px]  sm:top-60 sm:w-[50%] lg:w-[40%]  lg:top-1/2 text-right flex flex-col gap-5 ">
         <h4 className="sm:text-3xl text-lg font-bold ">
           صبح را شگفت انگیز شروع کنید{" "}
         </h4>
@@ -24,7 +24,7 @@ const CoffeeBanner = () => {
                 behavior: "smooth",
               });
             }}
-            className="mx-2 text-gray-950 bg-cream rounded-3xl px-4 py-2 shadow-sm shadow-cream border-none "
+            className="mx-2 text-gray-950  bg-cream rounded-3xl px-4 py-2 shadow-sm shadow-cream border-none "
           >
             ثبت سفارش
           </button>
@@ -33,7 +33,7 @@ const CoffeeBanner = () => {
       <img
         src={coffee}
         alt="دانه های قهوه"
-        className="absolute right-0 bottom-0  sm:block md:w-[50vh] sm:w-[40vh] h-[35vh] sm:h-[55vh] "
+        className="absolute right-0 bottom-0 z-[0] sm:block md:w-[50vh] sm:w-[40vh] h-[35vh] sm:h-[55vh] "
       />
 
       <img
