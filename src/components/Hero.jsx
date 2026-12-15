@@ -6,7 +6,7 @@ const Hero = () => {
   return (
     <div
       style={{ backgroundImage: `url(${imageHero})`, backgroundPosition:"center" }}
-      className="w-full h-auto min-h-[450px] lg:h-[110vh] bg-cover bg-no-repeat relative flex"
+      className="w-full h-auto min-h-[550px] lg:h-[110vh] bg-cover bg-no-repeat relative flex"
     >
       <div className="absolute top-20 left-10 text-right lg:top-60  lg:left-20 max-md:w-[70%] backdrop-blur-[3px] lg:backdrop-blur-0 md:left-28 ">
         <div>

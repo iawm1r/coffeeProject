@@ -41,6 +41,7 @@ const Header = () => {
   const itemCount = cartItems?.reduce((prev, current) => {
     return prev + current.count;
   }, 0);
+
   return (
     <header className="absolute top-0 inset-x-0 w-full z-[9999] text-white">
       <nav className="px-10 py-5">
@@ -62,9 +63,7 @@ const Header = () => {
           </div>
 
           <div className="lg:hidden relative">
-            <div
-              className={`flex gap-6 z-20 `}
-            >
+            <div className={`flex gap-6 z-20 `}>
               <button onClick={toggleIcones} className="lg:hidden  z-20">
                 <IoMdMenu className="w-6 h-6" />
               </button>
@@ -185,8 +184,10 @@ const Header = () => {
         ></div>
       )}
       <div
-        className={`fixed top-0  w-full h-[450px] bg-gray-400 text-gray-950 transform transition-transform duration-300 ease-in-out lg:hidden ${
-          isMenuOpen ? "translate-y-0" : "-translate-y-full"
+        className={`fixed  top-0 left-0 w-full h-[450px] bg-gray-400 text-gray-950 z-{999} transition-transform duration-300 ease-in-out lg:hidden ${
+          isMenuOpen
+            ? "translate-y-0"
+            : "-translate-y-[100%] pointer-events-none"
         }`}
       >
         <nav className=" py-5">
