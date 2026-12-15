@@ -18,17 +18,17 @@ const Cart = () => {
         <p className="text-gray-600 text-center">سبد خرید شما خالی است.</p>
       ) : (
         <>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
             {CoffeeMenu.map((p) => {
               if (cartItems.some((i) => i.id === p.id)) {
                 const cartItem = cartItems.find((i) => i.id === p.id);
 
                 return (
-                  <div key={p.id} className="relative pb-8 h-full flex flex-col">
+                  <div key={p.id} className="relative pb-8 h-full flex flex-col w-full">
                     <img
                       src={p.image}
                       alt={p.name}
-                      className="w-full  h-[200px]"
+                      className="w-full  h-[250px]"
                     />
 
                     <div className="relative bg-light shadow-lg pb-8 flex flex-col flex-1">
