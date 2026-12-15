@@ -205,6 +205,7 @@ const Header = () => {
                     onClick={() => {
                       setIsMenuOpen(false);
                     }}
+                    className="block"
                   >
                     خانه
                   </Link>
@@ -215,6 +216,7 @@ const Header = () => {
                     onClick={() => {
                       setIsMenuOpen(false);
                     }}
+                    className="block"
                   >
                     منو
                   </Link>
@@ -225,12 +227,17 @@ const Header = () => {
                     onClick={() => {
                       setIsMenuOpen(false);
                     }}
+                    className="block"
                   >
                     درباره ما
                   </Link>
                 </li>
                 <li className="bg-cream block w-full  py-2 hover:bg-gray-300 transition-all duration-500">
-                  <Link to="/#connect" onClick={() => setIsMenuOpen(false)}>
+                  <Link
+                    to="/#connect"
+                    onClick={() => setIsMenuOpen(false)}
+                    className="block"
+                  >
                     ارتباط با ما
                   </Link>
                 </li>
