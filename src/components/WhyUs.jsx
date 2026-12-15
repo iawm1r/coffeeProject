@@ -7,7 +7,7 @@ import { useNavigate } from "react-router-dom";
 const WhyUs = () => {
   const navigation = useNavigate()
   return (
-    <div className="relative" id="whyUs">
+    <div className="relative mt-[100px]" id="whyUs">
       <div className="absolute right-0 top-[-100px]">
         <img src={coffeBlast} alt="لوگو" className="w-[30vh] md:w-[30vh] lg:w-[40vh]" />
       </div>

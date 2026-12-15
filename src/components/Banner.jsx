@@ -30,8 +30,8 @@ const Banner = () => {
          بیشتر بدانید
         </button>
       </div>
-      <div className="absolute left-0 bottom-[-70px] md:bottom-[-100px] xl:bottom-[0px] lg:bottom-[-70px] ">
-        <img src={coffeeBlasd} alt="" className="md:w-[40vh] w-[30vh]" />
+      <div className="absolute left-0 bottom-[-90px] md:bottom-[-100px] xl:bottom-[0px] lg:bottom-[-70px] ">
+        <img src={coffeeBlasd} alt="" className="md:w-[40vh] w-[20vh]" />
       </div>
     </div>
   );
