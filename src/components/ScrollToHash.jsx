@@ -34,7 +34,7 @@ const ScrollToHash = () => {
       if (product) {
         product.scrollIntoView({
           behavior: "smooth",
-          bock: "center",
+          block: "center",
         });
       } else {
         return;

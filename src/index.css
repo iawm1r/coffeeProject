@@ -3,15 +3,26 @@
 @tailwind utilities;
 
 @font-face {
-    font-family: Tanha;
-    src: url('./assets/font/');
-    src: url('./assets/font/?#iefix') format('embedded-opentype'),
-         url('./assets/font/Tanha.woff') format('woff'),
-         url('./assets/font/Tanha.ttf') format('truetype');
-    font-weight: normal;
+  font-family: Tanha;
+  src: url("./assets/font/");
+  src:
+    url("./assets/font/?#iefix") format("embedded-opentype"),
+    url("./assets/font/Tanha.woff") format("woff"),
+    url("./assets/font/Tanha.ttf") format("truetype");
+  font-weight: normal;
+}
+html,
+body,
+#root,
+.App {
+  min-height: 100%;
+  overflow: visible;
 }
 
-body{
-    direction: rtl;
-    font-family: Tanha;
+html {
+  overflow-y: auto;
+}
+body {
+  direction: rtl;
+  font-family: Tanha;
 }

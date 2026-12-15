@@ -24,15 +24,15 @@ const Cart = () => {
                 const cartItem = cartItems.find((i) => i.id === p.id);
 
                 return (
-                  <div key={p.id} className="relative  pb-8 ">
+                  <div key={p.id} className="relative pb-8 h-full flex flex-col">
                     <img
                       src={p.image}
                       alt={p.name}
                       className="w-full  h-[200px]"
                     />
 
-                    <div className="relative bg-light shadow-lg pb-8 ">
-                      <div className="flex justify-center flex-col p-5 gap-4">
+                    <div className="relative bg-light shadow-lg pb-8 flex flex-col flex-1">
+                      <div  className="flex flex-col p-5 gap-4 flex-1">
                         <h3 className="text-brown font-bold text-xl">
                           {p.name}
                         </h3>
@@ -49,7 +49,7 @@ const Cart = () => {
 
                       <button
                         onClick={() => removeFromCart(p.id)}
-                        className="bg-red-500 absolute bottom-0 translate-x-1/2 translate-y-1/2  text-white py-3 w-[150px] rounded-full hover:bg-red-600 transform transition text-[15px]"
+                       className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 bg-red-500 text-white py-3 w-[150px] rounded-full hover:bg-red-600 transition text-[15px] whitespace-nowrap"
                       >
                         حذف از سبد خرید
                       </button>

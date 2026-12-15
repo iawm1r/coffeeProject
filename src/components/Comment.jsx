@@ -40,7 +40,7 @@ const Comment = () => {
     setShowForm(false);
   };
   return (
-    <div className="relative text-center my-0 h-auto min-h-[100vh]">
+    <div className="relative text-center my-[100px] h-auto ">
       <img
         src={Image1}
         className="absolute z-10 right-0 top-[20px] w-[20vh] md:w-[40vh] lg:w-[50vh] lg:top-[-100px] "

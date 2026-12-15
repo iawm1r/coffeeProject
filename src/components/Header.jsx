@@ -42,9 +42,9 @@ const Header = () => {
     return prev + current.count;
   }, 0);
   return (
-    <header className="fixed top-0 left-0 w-full text-white z-10">
+    <header className="absolute top-0 inset-x-0 w-full z-[9999] text-white">
       <nav className="px-10 py-5">
-        <div className="flex justify-between items-center ">
+        <div className="flex justify-between items-center gap-10 h-auto md:gap-0 ">
           <div className="hidden lg:flex lg:gap-6 lg:items-center">
             <h1>کافه گوشه</h1>
             <ul>
@@ -63,7 +63,7 @@ const Header = () => {
 
           <div className="lg:hidden relative">
             <div
-              className={`flex gap-6 z-20 ${isMenuOpen ? "fixed" : "relative"}`}
+              className={`flex gap-6 z-20 `}
             >
               <button onClick={toggleIcones} className="lg:hidden  z-20">
                 <IoMdMenu className="w-6 h-6" />
@@ -99,10 +99,10 @@ const Header = () => {
               </li>
             </ul>
           </div>
-          <div className="relative w-[340px]">
+          <div className="relative w-full md:w-[300px]">
             <form
               onSubmit={(e) => e.preventDefault()}
-              className="flex items-center w-[180px] sm:w-[300px] md:w-full mr-2 h-[42px] bg-white/85 border border-white/50 rounded-full px-3"
+              className="flex items-center w-full  sm:w-[300px] md:w-full mr-2 h-[42px] bg-white/85 border border-white/50 rounded-full px-3"
             >
               <input
                 type="text"
@@ -110,7 +110,7 @@ const Header = () => {
                 value={searchTerm}
                 onChange={handleSearch}
                 onFocus={() => setShowSuggestions(true)}
-                className="w-full bg-transparent outline-none border-none text-[#3c2113] text-[13px] text-right "
+                className="w-[100px] bg-transparent outline-none border-none text-[#3c2113] text-[13px] text-right "
               />
 
               <button type="submit">
@@ -163,9 +163,9 @@ const Header = () => {
               to="/signup"
               state={{ isLogin: false }}
               onClick={() => setIsMenuOpen(false)}
-              className="bg-cream w-[80px] py-1 shadow-sm shadow-cream rounded-xl text-gray-950 m-3"
+              className="bg-cream w-[80px] py-1 shadow-sm shadow-cream rounded-xl text-gray-950 m-3 hidden sm:block"
             >
-             ثبت نام
+              ثبت نام
             </Link>
             <Link
               to="/login"
