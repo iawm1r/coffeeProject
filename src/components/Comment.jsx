@@ -44,6 +44,7 @@ const Comment = () => {
       <img
         src={Image1}
         className="absolute z-10 right-0 top-[20px] w-[20vh] md:w-[40vh] lg:w-[50vh] lg:top-[-100px] "
+        alt="عکس"
       />
 
       <div className="text-center my-8">
